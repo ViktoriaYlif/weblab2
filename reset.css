@@ -1,0 +1,74 @@
+/* сброс стилей */
+/* убираем рамки, чтобы padding не ломал ширину */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+/* убираем отступы у всех элементов */
+* {
+  margin: 0;
+  padding: 0;
+}
+/* базовые настройки страницы */
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+/* картинки и видео не вылезают за экран */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* формы наследуют шрифт */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+/* кнопки без стандартных стилей */
+button {
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+/* отключаем анимации для тех, кто их не любит */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* списки без точек (для навигации) */
+ul[role="list"],
+ol[role="list"] {
+  list-style: none;
+}
+
+/* ссылки без подчёркивания */
+a {
+  color: inherit;
+  text-decoration: none;
+}
